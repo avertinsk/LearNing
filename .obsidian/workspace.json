@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "3f2c552482287ca1",
+    "type": "split",
+    "children": [
+      {
+        "id": "44d24255956eebc2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "526b0c94801a2022",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Новая вкладка"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d72439fb99ca2169",
+    "type": "split",
+    "children": [
+      {
+        "id": "70217ceb0041b865",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1376d7645a8fe770",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "fe0f64ce1fe57bb1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "0cdae70d59e3bcfa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "690890ed771c1842",
+    "type": "split",
+    "children": [
+      {
+        "id": "63e3cd293768a1b4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b726d95a4d4eb6ac",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для README"
+            }
+          },
+          {
+            "id": "55fe57dd7d8c8d12",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из README"
+            }
+          },
+          {
+            "id": "046ea366bc0704c6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "8380c1b597594e0e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура README"
+            }
+          },
+          {
+            "id": "73ec0b628eb2580b",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "markdown-importer:Импорт Markdown-файлов": false,
+      "zk-prefixer:Создать заметку с уникальным идентификатором": false,
+      "random-note:Открыть случайную заметку": false,
+      "bases:Создать новую базу": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-excalidraw-plugin:Создать новый чертеж": false,
+      "obsidian-git:Open Git source control": false,
+      "homepage:Open homepage": false,
+      "omnisearch:Omnisearch": false,
+      "auto-categories:Sync All Categories": false,
+      "templater-obsidian:Templater": false,
+      "command-overview:Command Overview": false,
+      "obsidian-recall:Start Recall Review": false
+    }
+  },
+  "active": "526b0c94801a2022",
+  "lastOpenFiles": [
+    "Templates/Bases/Friend.base",
+    "Categories/Friend.md",
+    "Templates/Bases/People.base",
+    "Templates/Bases/Companies.base",
+    "Categories/People.md",
+    "Categories/Companies.md",
+    "Templates/Bases/Evergreen.base",
+    "Categories/Evergreen.md",
+    "Templates/Bases/Psychologie-Entrance-Exam.base",
+    "Templates/Bases/Psychologie-Flashcard.base",
+    "Categories/Psychologie-Entrance-Exam.md",
+    "Categories/Psychologie-Flashcard.md",
+    "Categories",
+    "Templates/Bases",
+    "Templates",
+    "README.md",
+    "LearNing/Hanna.md",
+    "LearNing/Robert.md",
+    "LearNing/Avanade.md",
+    "LearNing/Custom-CSS-Notes.md",
+    "LearNing/Home.md",
+    "LearNing/Embrace Chaos.md",
+    "LearNing/README.md",
+    "LearNing/Lernpfad-Psychologie.md",
+    "LearNing/Future Plugins.md",
+    "LearNing/Attachments",
+    "LearNing/Categories",
+    "LearNing/Flashcards/Kapitel-1/Woraus setzt sich das Wort Psychologie zusammen.md",
+    "LearNing/Flashcards/Kapitel-1/Wofür steht die Psychologie als Wissenschaft.md",
+    "LearNing/Flashcards/Kapitel-1/Welche drei wissenschaftlichen Bereiche vereint die Psychologie.md",
+    "LearNing/Flashcards/Kapitel-1/Was untersucht die Sozialpsychologie.md",
+    "LearNing/Flashcards/Kapitel-1/Was untersucht die Entwicklungspsychologie.md",
+    "LearNing/Flashcards/Kapitel-1/Was untersucht die Biologische Psychologie.md",
+    "LearNing/Flashcards/Kapitel-1/Was untersucht die Allgemeine Psychologie.md",
+    "LearNing/Flashcards/Kapitel-1/Was sind die Grundlagenfächer der Psychologie.md",
+    "LearNing/Flashcards/Kapitel-1/Was sind die Anwendungsfächer der Psychologie.md"
+  ]
+}
